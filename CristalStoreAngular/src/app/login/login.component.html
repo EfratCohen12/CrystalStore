@@ -1,0 +1,26 @@
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
+
+  <h2>כניסה</h2>
+
+  <div class="form-group">
+    <label>שם מלא:</label>
+    <input formControlName="fullName" type="text" />
+    <div class="error" *ngIf="loginForm.get('fullName')?.invalid && loginForm.get('fullName')?.touched">
+      אנא הזן שם מלא תקין
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>אימייל:</label>
+    <input formControlName="email" type="email" />
+    <div class="error" *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
+      אנא הזן אימייל תקין
+    </div>
+  </div>
+
+  <div class="error" *ngIf="userNotFound">
+    משתמש עם הנתונים הללו לא נמצא
+  </div>
+
+  <button type="submit" [disabled]="loginForm.invalid">כניסה</button>
+</form>

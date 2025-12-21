@@ -1,0 +1,45 @@
+D:\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.deps.json
+D:\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.dll
+D:\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.pdb
+D:\project\CrystalStore\IDal\bin\Debug\net8.0\Dto.dll
+D:\project\CrystalStore\IDal\bin\Debug\net8.0\Dto.pdb
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.AssemblyReference.cache
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.AssemblyInfoInputs.cache
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.AssemblyInfo.cs
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.CoreCompileInputs.cache
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.Up2Date
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.dll
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\refint\IDal.dll
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.pdb
+D:\project\CrystalStore\IDal\obj\Debug\net8.0\ref\IDal.dll
+E:\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.deps.json
+E:\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.dll
+E:\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.pdb
+E:\project\CrystalStore\IDal\bin\Debug\net8.0\Dto.dll
+E:\project\CrystalStore\IDal\bin\Debug\net8.0\Dto.pdb
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.AssemblyReference.cache
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.AssemblyInfoInputs.cache
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.AssemblyInfo.cs
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.CoreCompileInputs.cache
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.Up2Date
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.dll
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\refint\IDal.dll
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.pdb
+E:\project\CrystalStore\IDal\obj\Debug\net8.0\ref\IDal.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.deps.json
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\bin\Debug\net8.0\IDal.pdb
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\bin\Debug\net8.0\Dto.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\bin\Debug\net8.0\Dto.pdb
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.AssemblyReference.cache
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.AssemblyInfoInputs.cache
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.AssemblyInfo.cs
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.CoreCompileInputs.cache
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.csproj.Up2Date
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\refint\IDal.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\IDal.pdb
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IDal\obj\Debug\net8.0\ref\IDal.dll

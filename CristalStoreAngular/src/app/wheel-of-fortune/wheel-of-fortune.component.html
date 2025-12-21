@@ -1,0 +1,13 @@
+<div class="wrapper">
+
+    <!-- חץ שמראה על החלק שהגלגל ייעצר עליו -->
+    <div class="arrow"></div>
+  
+    <!-- הגלגל -->
+    <div class="wheel" [style.transform]="rotationStyle"></div>
+  
+  </div>
+  
+  <button class="spin-btn" (click)="spin()">סובב</button>
+  
+  <p class="result" *ngIf="result">התוצאה: {{ result }}</p>

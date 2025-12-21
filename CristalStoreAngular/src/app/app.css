@@ -1,0 +1,176 @@
+/* סרגל עליון */
+header {
+  
+  padding: 15px 50px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: 'Assistant', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+/* מבנה הסרגל */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* צד שמאל – לוגו */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 55px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.08);
+}
+
+/* צד ימין – קישורים */
+.nav-links {
+  display: flex;
+  align-items: center;
+  margin: 0;
+
+  justify-content: space-between; /* פיזור שווה */
+  width: 100%; /* כדי שיתפזרו לאורך כל הסרגל */
+}
+
+/* שאר הקישורים */
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-size: 15px;
+  margin-left: 15px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* קישור ראשון (פעם היה הבולט) — עכשיו כולם זהים */
+.nav-links a:first-child {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* אפקט hover */
+.nav-links a:hover {
+  background-color: rgba(255,255,255,0.3);
+  color: #ffe6f0;
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* ריספונסיביות למובייל */
+@media (max-width: 768px) {
+
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-links a {
+    margin-left: 0;
+  }
+}
+/* סרגל עליון */
+header {
+  direction: rtl;
+  background: linear-gradient(90deg, #ffd6e0, #f3c6d1); /* ורוד פסטל עדין */
+  padding: 15px 50px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: 'Assistant', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+/* מבנה הסרגל */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* צד שמאל – לוגו */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 55px;
+  height: auto;
+  transition: 0.3s;
+}
+
+
+
+/* צד ימין – קישורים */
+.nav-links {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+/* שאר הקישורים */
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-size: 15px;
+  margin-left: 15px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* קישור ראשון (פעם היה הבולט) — עכשיו כולם זהים */
+.nav-links a:first-child {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* אפקט hover */
+.nav-links a:hover {
+  background-color: rgba(255,255,255,0.3);
+  color: #ffe6f0;
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* ריספונסיביות למובייל */
+@media (max-width: 768px) {
+
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-links a {
+    margin-left: 0;
+  }
+}

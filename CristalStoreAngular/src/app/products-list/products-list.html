@@ -1,0 +1,61 @@
+<!-- HTML -->
+
+<div class="products-page">
+
+  <div class="filters">
+    <div class="filter filter-category">
+      <label for="categorySelect">קטגוריה</label>
+      <select id="categorySelect" (change)="CategorySort($event)">
+        <option value="">כל הקטגוריות</option>
+        <option *ngFor="let l of Categorylist">{{ l.categoryName }}</option>
+      </select>
+    </div>
+
+
+    <div class="filter filter-category">
+      <label for="categorySelect">מיין לפי מחיר</label>
+      <select id="categorySelect" (change)="SortPrice($event)">
+        <option value="randomal">רנדומלי</option>
+        <option value="min">מהנמוך לגבוה</option>
+        <option value="max">מהגבוה לנמוך</option>
+      </select>
+    </div>
+
+    <div class="filter filter-price">
+      <label for="priceRange">מחיר</label>
+      <input id="priceRange" type="range" min="0" max="500" [(ngModel)]="priceFilter" (input)="filterByPrice()">
+      <span class="price-value">{{ priceFilter }}₪</span>
+    </div>
+
+    <div class="filter filter-company">
+      <label>חברה</label>
+      <ul class="company-list">
+        <li *ngFor="let l of CompanyList" class="company-item">
+          <label>
+            <input type="checkbox" [value]="l.companyName" (change)="SortByCompany(l, $event)">
+            {{ l.companyName }}
+          </label>
+        </li>
+      </ul>
+    </div>
+
+
+  </div>
+
+  <div class="products-list">
+    <div class="product-card" *ngFor="let l of Productslist">
+      <div [routerLink]="['/ProductDetails', l.productId]">
+        <img [src]="'http://localhost:5235/' + l.imageUrl" alt="{{ l.productName }}" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">{{ l.productName }}</h3>
+          <p class="product-category">קטגוריה: {{ l.categoryName }}</p>
+          <p class="product-price">מחיר: {{ l.price }}₪</p>
+          <p class="product-company"> {{ l.companyName }} :חברה</p>
+        </div>
+      </div>
+      <button (click)="add(l)">הוסף לסל</button>
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,220 @@
+/* Footer - עיצוב Apple */
+
+/* Container ראשי */
+.footer {
+  background: #f5f5f7;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  margin-top: 60px;
+  padding: 0;
+  color: inherit;
+}
+.intro-container {
+  width: 100%;
+  height: 90vh; /* חצי מסך */
+  overflow: hidden;
+  position: relative;
+}
+
+
+
+.intro-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* תוכן הפוטר */
+.footer-container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  width: 90%;
+}
+
+/* סקציה בפוטר */
+.footer-section {
+  text-align: right;
+}
+
+/* כותרת ראשית */
+.footer-title {
+  font-size: 21px;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 12px 0;
+  line-height: 1.19048;
+  letter-spacing: 0.011em;
+}
+
+/* טקסט תיאור */
+.footer-text {
+  font-size: 12px;
+  line-height: 1.7;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: #6e6e73;
+  margin: 0;
+}
+
+/* כותרת משנה */
+.footer-subtitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 12px 0;
+  line-height: 1.33337;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+/* רשימה */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: #6e6e73;
+  margin-bottom: 8px;
+  transition: color 0.2s ease;
+}
+
+.footer-list li:hover {
+  color: #1d1d1f;
+}
+
+.footer-list a {
+  color: #0071e3;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-list a:hover {
+  color: #0077ed;
+  text-decoration: underline;
+}
+
+/* אייקונים חברתיים */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  justify-content: flex-start;
+}
+
+.social-icons span {
+  font-size: 20px;
+  color: #6e6e73;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.social-icons span:hover {
+  color: #0071e3;
+  transform: scale(1.15);
+}
+
+/* חלק תחתון */
+.footer-bottom {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  border-top: 1px solid #d2d2d7;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: #6e6e73;
+  margin-top: 30px;
+}
+
+/* Responsive Design - Tablet */
+@media (max-width: 1068px) {
+  .footer-container {
+    padding: 36px 48px;
+    gap: 48px;
+  }
+
+  .footer-bottom {
+    padding: 18px 48px;
+  }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 734px) {
+  .footer {
+    margin-top: 60px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 32px 16px;
+    gap: 32px;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+
+  .footer-title {
+    font-size: 19px;
+  }
+
+  .footer-text {
+    font-size: 11px;
+  }
+
+  .footer-subtitle {
+    font-size: 11px;
+  }
+
+  .footer-list li {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+
+  .footer-bottom {
+    padding: 16px;
+    font-size: 11px;
+  }
+}
+
+/* אנימציות כניסה */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-container {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-section:first-child {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.1s backwards;
+}
+
+.footer-section:last-child {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.2s backwards;
+}
+
+.footer-bottom {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.3s backwards;
+}

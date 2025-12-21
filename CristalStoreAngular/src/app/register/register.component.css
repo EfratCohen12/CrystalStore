@@ -1,0 +1,262 @@
+/* טופס הרשמה - עיצוב Apple */
+
+/* Container ראשי */
+.register-form {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* כותרת */
+.register-form h2 {
+  font-size: 40px;
+  font-weight: 600;
+  color: #1d1d1f;
+  text-align: center;
+  margin: 0 0 48px 0;
+  line-height: 1.1;
+  letter-spacing: -0.005em;
+}
+
+/* קבוצת שדות */
+.form-group {
+  margin-bottom: 24px;
+  position: relative;
+}
+
+/* תוויות */
+.form-group label {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin-bottom: 8px;
+  letter-spacing: -0.022em;
+  text-align: right;
+}
+
+/* שדות קלט - Apple Style */
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 17px;
+  color: #1d1d1f;
+  background: #ffffff;
+  border: 1px solid #d2d2d7;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  letter-spacing: -0.022em;
+  box-sizing: border-box;
+  direction: rtl;
+  text-align: right;
+}
+
+.form-group input:hover {
+  border-color: #86868b;
+}
+
+.form-group input:focus {
+  border-color: #0071e3;
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.1);
+}
+
+/* שדה לא תקין */
+.form-group input.ng-invalid.ng-touched {
+  border-color: #ff3b30;
+}
+
+.form-group input.ng-invalid.ng-touched:focus {
+  border-color: #ff3b30;
+  box-shadow: 0 0 0 4px rgba(255, 59, 48, 0.1);
+}
+
+/* הודעות שגיאה */
+.error {
+  display: block;
+  font-size: 14px;
+  color: #ff3b30;
+  margin-top: 8px;
+  line-height: 1.42859;
+  letter-spacing: -0.016em;
+  text-align: right;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* שדה תאריך */
+.form-group input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.form-group input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.form-group input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+/* כפתור שליחה - Apple Style */
+.register-form button[type="submit"] {
+  width: 100%;
+  padding: 14px 28px;
+  margin-top: 32px;
+  border: none;
+  border-radius: 12px;
+  background: #0071e3;
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: none;
+  letter-spacing: -0.022em;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.register-form button[type="submit"]:hover:not(:disabled) {
+  background: #0077ed;
+  box-shadow: 0 4px 16px rgba(0, 113, 227, 0.3);
+}
+
+.register-form button[type="submit"]:active:not(:disabled) {
+  background: #006edb;
+  transform: scale(0.98);
+}
+
+/* כפתור מושבת */
+.register-form button[type="submit"]:disabled {
+  background: #f5f5f7;
+  color: #86868b;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Placeholder */
+.form-group input::placeholder {
+  color: #86868b;
+  opacity: 1;
+}
+
+/* Auto-fill styling */
+.form-group input:-webkit-autofill,
+.form-group input:-webkit-autofill:hover,
+.form-group input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+  -webkit-text-fill-color: #1d1d1f;
+  border-color: #d2d2d7;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Responsive Design - Tablet */
+@media (max-width: 1068px) {
+  .register-form {
+    max-width: 420px;
+    padding: 40px 24px 60px;
+  }
+
+  .register-form h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 734px) {
+  .register-form {
+    padding: 32px 16px 48px;
+  }
+
+  .register-form h2 {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+  }
+
+  .form-group label {
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+
+  .form-group input {
+    padding: 12px 14px;
+    font-size: 16px;
+  }
+
+  .error {
+    font-size: 13px;
+    margin-top: 6px;
+  }
+
+  .register-form button[type="submit"] {
+    padding: 12px 24px;
+    font-size: 15px;
+    margin-top: 24px;
+  }
+}
+
+/* אנימציות כניסה */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-form {
+  animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.register-form h2 {
+  animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1) 0.1s backwards;
+}
+
+.form-group {
+  animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+}
+
+.form-group:nth-child(2) { animation-delay: 0.15s; }
+.form-group:nth-child(3) { animation-delay: 0.2s; }
+.form-group:nth-child(4) { animation-delay: 0.25s; }
+.form-group:nth-child(5) { animation-delay: 0.3s; }
+.form-group:nth-child(6) { animation-delay: 0.35s; }
+
+.register-form button[type="submit"] {
+  animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1) 0.4s backwards;
+}
+
+/* Focus visible - Accessibility */
+.form-group input:focus-visible {
+  outline: 2px solid #0071e3;
+  outline-offset: 2px;
+}
+
+.register-form button:focus-visible {
+  outline: 2px solid #0071e3;
+  outline-offset: 2px;
+}

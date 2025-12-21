@@ -1,0 +1,18 @@
+
+
+
+  <div class="products-list" *ngIf="product">
+        <div class="product-card" >
+      <img [src]="'http://localhost:5235/' + product.imageUrl" alt="{{ product.productName }}" class="product-image">
+      <div class="product-info">
+        <h3 class="product-name">{{ product.productName }}</h3>
+        <p class="product-category">תאור מוצר: {{ product.description }}</p>
+        <p class="product-category">קטגוריה: {{ product.categoryName }}</p>
+        <p class="product-price">מחיר: {{ product.price }}₪</p>
+        <p class="product-company"> {{ product.companyName }} :חברה</p>
+
+      </div>
+           <button (click)="add(product)" >הוסף לסל</button> 
+    </div>
+   
+   </div>

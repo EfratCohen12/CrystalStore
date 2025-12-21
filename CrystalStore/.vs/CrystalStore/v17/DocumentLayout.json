@@ -1,0 +1,942 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\idal\\iluckydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|solutionrelative:idal\\iluckydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\crystalstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\crystalstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\customerconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\customerconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\productconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\productconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|solutionrelative:dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\luckydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\luckydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\controllers\\luckycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\luckycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\iluckybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\iluckybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\icustomerbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\icustomerbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\bll\\luckybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|solutionrelative:bll\\luckybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\bll\\orderbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|solutionrelative:bll\\orderbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\iorderbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\iorderbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dto\\luckydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|solutionrelative:dto\\luckydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\luckyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\luckyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\colorsdiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\colorsdiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\orderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\orderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\bll\\customerbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|solutionrelative:bll\\customerbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\bll\\companybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|solutionrelative:bll\\companybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\idal\\icustomerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|solutionrelative:idal\\icustomerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\idal\\iorderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|solutionrelative:idal\\iorderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\webapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3435DF-9BFA-4A25-B2C1-633841B0C4B7}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\bll\\categorybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|solutionrelative:bll\\categorybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\icompanybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\icompanybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\icategorybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\icategorybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\bll\\ptoductbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A1E37-7ACF-4C7C-8EF0-06C28576780D}|Bll\\Bll.csproj|solutionrelative:bll\\ptoductbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\orderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\orderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\iproductbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\iproductbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\idal\\icompanydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|solutionrelative:idal\\icompanydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\categorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\categorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\companydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\companydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\idal\\iproductdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|solutionrelative:idal\\iproductdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dto\\shoppingcartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|solutionrelative:dto\\shoppingcartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\idal\\icategorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F9F82-D9DF-457A-A8FE-EF84501DEE14}|IDal\\IDal.csproj|solutionrelative:idal\\icategorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\shoppingcartheaderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\shoppingcartheaderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\shoppingcartitemconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\shoppingcartitemconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\productorderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\productorderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\orderdetailconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\orderdetailconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\shoppingcartheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\shoppingcartheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\companyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\companyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dto\\shoppingcartheaderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|solutionrelative:dto\\shoppingcartheaderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dto\\productorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|solutionrelative:dto\\productorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0ABB9B-4F44-4CD1-81A1-CABF7F258083}|Dto\\Dto.csproj|solutionrelative:dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\shoppingcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\shoppingcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\ibll\\ibll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61D95838-84AF-4E55-9D7D-11D13558DB0F}|IBll\\IBll.csproj|solutionrelative:ibll\\ibll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|c:\\users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\desktop\\project\\crystalstore\\dal\\converters\\categoryconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA026EE4-8131-4564-B2F2-DCA2DF383203}|Dal\\Dal.csproj|solutionrelative:dal\\converters\\categoryconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\CustomerConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\CustomerConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\CustomerConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\CustomerConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T08:46:45.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebApi.http",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\WebApi.http",
+              "RelativeDocumentMoniker": "WebApi\\WebApi.http",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\WebApi.http",
+              "RelativeToolTip": "WebApi\\WebApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-11T08:06:06.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Program.cs",
+              "RelativeToolTip": "WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:30:43.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\appsettings.json",
+              "RelativeToolTip": "WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T21:33:39.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\ProductDal.cs",
+              "RelativeDocumentMoniker": "Dal\\ProductDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\ProductDal.cs",
+              "RelativeToolTip": "Dal\\ProductDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:57:53.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrystalStoreContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\CrystalStoreContext.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\CrystalStoreContext.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\CrystalStoreContext.cs",
+              "RelativeToolTip": "Dal\\models\\CrystalStoreContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA7wCQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:09:05.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IluckyDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IluckyDal.cs",
+              "RelativeDocumentMoniker": "IDal\\IluckyDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IluckyDal.cs",
+              "RelativeToolTip": "IDal\\IluckyDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:24:53.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "luckyController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\luckyController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\luckyController.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\luckyController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\luckyController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:25:35.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:12:00.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICustomerBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\ICustomerBll.cs",
+              "RelativeDocumentMoniker": "IBll\\ICustomerBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\ICustomerBll.cs",
+              "RelativeToolTip": "IBll\\ICustomerBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:54:58.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:36:36.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "orderBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\orderBll.cs",
+              "RelativeDocumentMoniker": "Bll\\orderBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\orderBll.cs",
+              "RelativeToolTip": "Bll\\orderBll.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:43:11.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Dto\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ProductDto.cs",
+              "RelativeToolTip": "Dto\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:29:55.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ProductConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\ProductConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ProductConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\ProductConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:54:05.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IOrderBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IOrderBll.cs",
+              "RelativeDocumentMoniker": "IBll\\IOrderBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IOrderBll.cs",
+              "RelativeToolTip": "IBll\\IOrderBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:43:37.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "luckyConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\luckyConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\luckyConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\luckyConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\luckyConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:26:41.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IluckyBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IluckyBll.cs",
+              "RelativeDocumentMoniker": "IBll\\IluckyBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IluckyBll.cs",
+              "RelativeToolTip": "IBll\\IluckyBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:24:17.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "luckyDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\luckyDal.cs",
+              "RelativeDocumentMoniker": "Dal\\luckyDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\luckyDal.cs",
+              "RelativeToolTip": "Dal\\luckyDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:22:30.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "luckyDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\luckyDto.cs",
+              "RelativeDocumentMoniker": "Dto\\luckyDto.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\luckyDto.cs",
+              "RelativeToolTip": "Dto\\luckyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:26:02.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "luckyBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\luckyBll.cs",
+              "RelativeDocumentMoniker": "Bll\\luckyBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\luckyBll.cs",
+              "RelativeToolTip": "Bll\\luckyBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:22:01.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\Company.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\Company.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\Company.cs",
+              "RelativeToolTip": "Dal\\models\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:46:41.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ColorsDiscount.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\ColorsDiscount.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\ColorsDiscount.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\ColorsDiscount.cs",
+              "RelativeToolTip": "Dal\\models\\ColorsDiscount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:46:34.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CompanyBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\CompanyBll.cs",
+              "RelativeDocumentMoniker": "Bll\\CompanyBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\CompanyBll.cs",
+              "RelativeToolTip": "Bll\\CompanyBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:53:40.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\CustomerDal.cs",
+              "RelativeDocumentMoniker": "Dal\\CustomerDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\CustomerDal.cs",
+              "RelativeToolTip": "Dal\\CustomerDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:55:41.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CustomerBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\CustomerBll.cs",
+              "RelativeDocumentMoniker": "Bll\\CustomerBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\CustomerBll.cs",
+              "RelativeToolTip": "Bll\\CustomerBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:54:06.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "orderDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\orderDal.cs",
+              "RelativeDocumentMoniker": "Dal\\orderDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\orderDal.cs",
+              "RelativeToolTip": "Dal\\orderDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:44:58.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IcustomerDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IcustomerDal.cs",
+              "RelativeDocumentMoniker": "IDal\\IcustomerDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IcustomerDal.cs",
+              "RelativeToolTip": "IDal\\IcustomerDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:56:08.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IOrderDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IOrderDal.cs",
+              "RelativeDocumentMoniker": "IDal\\IOrderDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IOrderDal.cs",
+              "RelativeToolTip": "IDal\\IOrderDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:44:31.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:46:31.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "orderController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\orderController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\orderController.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\orderController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\orderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:42:33.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\Category.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\Category.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\Category.cs",
+              "RelativeToolTip": "Dal\\models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:43:46.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ICategoryBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\ICategoryBll.cs",
+              "RelativeDocumentMoniker": "IBll\\ICategoryBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\ICategoryBll.cs",
+              "RelativeToolTip": "IBll\\ICategoryBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:10:48.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PtoductBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\PtoductBll.cs",
+              "RelativeDocumentMoniker": "Bll\\PtoductBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\PtoductBll.cs",
+              "RelativeToolTip": "Bll\\PtoductBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:18:45.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoryBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\CategoryBll.cs",
+              "RelativeDocumentMoniker": "Bll\\CategoryBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Bll\\CategoryBll.cs",
+              "RelativeToolTip": "Bll\\CategoryBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:10:03.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\WebApi\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:16:40.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ICompanyBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\ICompanyBll.cs",
+              "RelativeDocumentMoniker": "IBll\\ICompanyBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\ICompanyBll.cs",
+              "RelativeToolTip": "IBll\\ICompanyBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:57:06.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\OrderConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\OrderConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\OrderConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\OrderConverter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:03:58.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CategoryDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\CategoryDal.cs",
+              "RelativeDocumentMoniker": "Dal\\CategoryDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\CategoryDal.cs",
+              "RelativeToolTip": "Dal\\CategoryDal.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:48:56.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IProductBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IProductBll.cs",
+              "RelativeDocumentMoniker": "IBll\\IProductBll.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IProductBll.cs",
+              "RelativeToolTip": "IBll\\IProductBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:21:13.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CompanyDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\CompanyDal.cs",
+              "RelativeDocumentMoniker": "Dal\\CompanyDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\CompanyDal.cs",
+              "RelativeToolTip": "Dal\\CompanyDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:48:04.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IProductDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IProductDal.cs",
+              "RelativeDocumentMoniker": "IDal\\IProductDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\IProductDal.cs",
+              "RelativeToolTip": "IDal\\IProductDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:01:40.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ICompanyDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\ICompanyDal.cs",
+              "RelativeDocumentMoniker": "IDal\\ICompanyDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\ICompanyDal.cs",
+              "RelativeToolTip": "IDal\\ICompanyDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:52:47.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ShoppingCartItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ShoppingCartItemDto.cs",
+              "RelativeDocumentMoniker": "Dto\\ShoppingCartItemDto.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ShoppingCartItemDto.cs",
+              "RelativeToolTip": "Dto\\ShoppingCartItemDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:24:23.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ICategoryDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\ICategoryDal.cs",
+              "RelativeDocumentMoniker": "IDal\\ICategoryDal.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IDal\\ICategoryDal.cs",
+              "RelativeToolTip": "IDal\\ICategoryDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:50:30.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ShoppingCartHeaderConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ShoppingCartHeaderConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\ShoppingCartHeaderConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ShoppingCartHeaderConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\ShoppingCartHeaderConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:35:33.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ShoppingCartItemConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ShoppingCartItemConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\ShoppingCartItemConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ShoppingCartItemConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\ShoppingCartItemConverter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:35:10.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProductOrderConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ProductOrderConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\ProductOrderConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\ProductOrderConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\ProductOrderConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:39:10.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "OrderDetailConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\OrderDetailConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\OrderDetailConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\OrderDetailConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\OrderDetailConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:43:07.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ShoppingCartHeader.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\ShoppingCartHeader.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\ShoppingCartHeader.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\ShoppingCartHeader.cs",
+              "RelativeToolTip": "Dal\\models\\ShoppingCartHeader.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:23:43.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CompanyConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\CompanyConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\CompanyConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\CompanyConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\CompanyConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:43:39.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ShoppingCartHeaderDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ShoppingCartHeaderDto.cs",
+              "RelativeDocumentMoniker": "Dto\\ShoppingCartHeaderDto.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ShoppingCartHeaderDto.cs",
+              "RelativeToolTip": "Dto\\ShoppingCartHeaderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:24:38.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ProductOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ProductOrderDto.cs",
+              "RelativeDocumentMoniker": "Dto\\ProductOrderDto.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\ProductOrderDto.cs",
+              "RelativeToolTip": "Dto\\ProductOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:34:18.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "Dto\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dto\\CustomerDto.cs",
+              "RelativeToolTip": "Dto\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:29:52.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ShoppingCartItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\ShoppingCartItem.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\ShoppingCartItem.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\ShoppingCartItem.cs",
+              "RelativeToolTip": "Dal\\models\\ShoppingCartItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:23:53.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\Product.cs",
+              "RelativeDocumentMoniker": "Dal\\models\\Product.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\models\\Product.cs",
+              "RelativeToolTip": "Dal\\models\\Product.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:12:42.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IBll.csproj",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IBll.csproj",
+              "RelativeDocumentMoniker": "IBll\\IBll.csproj",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\IBll\\IBll.csproj",
+              "RelativeToolTip": "IBll\\IBll.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-16T21:20:53.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CategoryConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\CategoryConverter.cs",
+              "RelativeDocumentMoniker": "Dal\\Converters\\CategoryConverter.cs",
+              "ToolTip": "C:\\Users\\\u05D0\u05E4\u05E8\u05EA \u05DB\u05D4\u05DF\\Desktop\\project\\CrystalStore\\Dal\\Converters\\CategoryConverter.cs",
+              "RelativeToolTip": "Dal\\Converters\\CategoryConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:59:03.077Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

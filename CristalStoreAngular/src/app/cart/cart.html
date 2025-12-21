@@ -1,0 +1,19 @@
+<div class="cart-list">
+  <div class="cart-card" *ngFor="let l of productCartToShow">
+    <img [src]="'http://localhost:5235/' + l.product.imageUrl" alt="{{ l.product.productName }}">
+    <h3>{{ l.product.productName }}</h3>
+    <p>קטגוריה: {{ l.product.categoryName }}</p>
+    <p>{{ l.product.companyName }} :חברה</p>
+    <p>{{ l.product.description }} :תיאור</p>
+    <p>{{ l.product.lastUpdate }} :תאריך עדכון אחרון</p>
+    <p>{{ l.amount }} :כמות</p>
+    <p>מחיר: {{ l.finalPrice }}₪</p>
+  </div>
+</div>
+
+<h1 class="total-price">{{ totalPrice }} ₪ מחיר סופי:</h1>
+
+<div class="cart-actions">
+  <button (click)="endShopping()">סיום הקניה</button>
+  <button (click)="onClick()" [routerLink]="['/wheel-of-fortune']" [disabled]="buttonDisabled">גלגל את המזל</button>
+</div>

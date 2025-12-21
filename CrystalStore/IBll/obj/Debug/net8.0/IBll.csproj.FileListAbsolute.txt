@@ -1,0 +1,45 @@
+D:\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.deps.json
+D:\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.dll
+D:\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.pdb
+D:\project\CrystalStore\IBll\bin\Debug\net8.0\Dto.dll
+D:\project\CrystalStore\IBll\bin\Debug\net8.0\Dto.pdb
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.AssemblyReference.cache
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.AssemblyInfoInputs.cache
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.AssemblyInfo.cs
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.CoreCompileInputs.cache
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.Up2Date
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.dll
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\refint\IBll.dll
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.pdb
+D:\project\CrystalStore\IBll\obj\Debug\net8.0\ref\IBll.dll
+E:\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.deps.json
+E:\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.dll
+E:\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.pdb
+E:\project\CrystalStore\IBll\bin\Debug\net8.0\Dto.dll
+E:\project\CrystalStore\IBll\bin\Debug\net8.0\Dto.pdb
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.AssemblyReference.cache
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.AssemblyInfoInputs.cache
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.AssemblyInfo.cs
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.CoreCompileInputs.cache
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.Up2Date
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.dll
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\refint\IBll.dll
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.pdb
+E:\project\CrystalStore\IBll\obj\Debug\net8.0\ref\IBll.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.deps.json
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\bin\Debug\net8.0\IBll.pdb
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\bin\Debug\net8.0\Dto.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\bin\Debug\net8.0\Dto.pdb
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.AssemblyReference.cache
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.AssemblyInfoInputs.cache
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.AssemblyInfo.cs
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.CoreCompileInputs.cache
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.csproj.Up2Date
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\refint\IBll.dll
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\IBll.pdb
+C:\Users\אפרת כהן\Desktop\project\CrystalStore\IBll\obj\Debug\net8.0\ref\IBll.dll
