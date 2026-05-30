@@ -26,10 +26,13 @@ export class Cart implements OnInit {
   amountCart: { productId: number, amount: number, finalPrice: number }[] = [];
   productCartToShow: { product: Products, amount: number, finalPrice: number }[] = [];
   constructor(@Inject(PLATFORM_ID) private platformId: Object, private crd: ChangeDetectorRef, private CartService: CartService, private LuckyServiceService: LuckyServiceService) { }
+  
   ngOnInit() {
-  const saved = localStorage.getItem('buttonDisabled');
-  this.buttonDisabled = saved === 'true';
     if (!isPlatformBrowser(this.platformId)) return;
+
+    const saved = localStorage.getItem('buttonDisabled');
+    this.buttonDisabled = saved === 'true';
+
     let productCartJOSN = localStorage.getItem('cart');
     if (productCartJOSN) {
       this.productCart = JSON.parse(productCartJOSN);
@@ -56,10 +59,12 @@ export class Cart implements OnInit {
     this.crd.detectChanges();
     
   }
-onClick(){
+
+  onClick(){
     this.buttonDisabled = true;
-      localStorage.setItem('buttonDisabled', 'true');
-}
+    localStorage.setItem('buttonDisabled', 'true');
+  }
+
   endShopping() {
     if (localStorage.getItem('customer') == null) {
       alert('יש לבצע התחברות כדי לסיים קניה')
@@ -74,7 +79,7 @@ onClick(){
           let orderDetail = new OrderDetails(this.productCartToShow[i].amount, this.productCartToShow[i].product)
           this.orderDetails.push(orderDetail)
         }
-       this.percent = this.LuckyServiceService.getPercentValue()
+        this.percent = this.LuckyServiceService.getPercentValue()
         let customerNameJson = localStorage.getItem('customer')
         let customer = customerNameJson ? JSON.parse(customerNameJson) : null;
         let order = new Order(customer.CustomerName, this.totalPrice, customer.customerEmail, this.orderDetails)
@@ -84,7 +89,5 @@ onClick(){
 
       }
     }
-
-
   }
 }
